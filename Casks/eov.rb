@@ -1,15 +1,15 @@
 cask "eov" do
-    version "1.1.0"
+    version "1.1.1"
 
     on_arm do
-        sha256 "bd6df57bff23e947eda06cf76b217582d971b6c05c09872bf6300f9339564fdd"
+        sha256 "03188b3ddb6d6c0ed1b708a958842627c00489c97b6cc8a00ccfc70646d50837"
 
-        url "https://github.com/eosin-platform/eov/releases/download/v1.1.0/eov-v1.1.0-macos-arm64.zip"
+        url "https://github.com/eosin-platform/eov/releases/download/v1.1.1/eov-v1.1.1-macos-arm64.zip"
     end
     on_intel do
-        sha256 "eba8b0338ac5789224ad5f1476ca7a66cbb6f623affa6908c58c3a86c544d3e2"
+        sha256 "542399ab2e879ac06b9d599816228e037b42367cf618a74eaad015ca91938512"
 
-        url "https://github.com/eosin-platform/eov/releases/download/v1.1.0/eov-v1.1.0-macos-x86_64.zip"
+        url "https://github.com/eosin-platform/eov/releases/download/v1.1.1/eov-v1.1.1-macos-x86_64.zip"
     end
 
     name "eov"
