@@ -1,8 +1,8 @@
 cask "eov" do
-    version "1.1.2"
-    sha256 "fcd8516ec58f65e9a6b6c03749899cb3b18f63ada304f65e24b691b8e4a20344"
+    version "1.1.3"
+    sha256 "dcb3f3677e0c673b4e8e4609d7d1d51eeb8b66a6773da3d1d751d64ca31f30ea"
 
-    url "https://github.com/eosin-platform/eov/releases/download/v1.1.2/eov-v1.1.2-macos-arm64.zip"
+    url "https://github.com/eosin-platform/eov/releases/download/v1.1.3/eov-v1.1.3-macos-arm64.zip"
 
     name "eov"
     desc "Lightweight, cross-platform Whole Slide Image (WSI) viewer for digital pathology"
